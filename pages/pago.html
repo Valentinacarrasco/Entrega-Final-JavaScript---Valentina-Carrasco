@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="shortcut icon" href="../assets/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Moondust | Checkout</title>
+</head>
+
+<body>
+    <header>
+        <h1>Moondust ☾</h1>
+    </header>
+
+    <main>
+        <section class="pago">
+            <h2>Checkout</h2>
+            <h3>Resumen de tu compra</h3>
+            <section class="resumen-compra">
+                <section class="formulario-pago">
+                    <form action="" id="form-pago" >
+                        <label for="">Nombre Completo</label>
+                        <input type="text" id="nombre-cliente" required>
+                        <label for="">Correo</label>
+                        <input type="email" required>
+                        <label for="">Método de pago</label>
+                        <div class="metodo-pago">
+                            <label>
+                                <input type="radio" name="metodo" value="debito" required>
+                                Tarjeta Débito
+                            </label>
+                            <label>
+                                <input type="radio" name="metodo" value="credito" required>
+                                Tarjeta Crédito
+                            </label>
+                        </div>
+                        <label for="">Numero de Tarjeta</label>
+                        <input type="text" maxlength="16" pattern="\d{16}" required>
+                        <label for="">Fecha de Vencimiento</label>
+                        <input type="month" required>
+                        <label for="">Código de Seguridad (CVV)</label>
+                        <input type="text" maxlength="3" pattern="\d{3}" required>
+                        <section class="finalizar-compra">
+                            <h4 id="total-pago"></h4>
+                            <button type="submit">Realizar Pedido</button>
+                        </section>
+                    </form>
+                </section>
+                <section class="resumen-productos">
+                </section>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <h3>Moondust © 2025</h3>
+        <a href="https://www.instagram.com/" target="_blank"><i class="bi bi-instagram"></i></a>
+        <a href="https://web.whatsapp.com/" target="_blank"><i class="bi bi-whatsapp"></i></a>
+        <a href="https://www.tiktok.com/es/" target="_blank"><i class="bi bi-tiktok"></i></a>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../pago.js"></script>
+</body>
+
+</html>

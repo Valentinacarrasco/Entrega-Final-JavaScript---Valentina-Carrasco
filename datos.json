@@ -1,0 +1,86 @@
+[
+        {
+        "id": 1,
+        "nombre": "Aries",
+        "descripcion": "Cuadro decorativo signo Aries, 60 x 70 cm",
+        "precio": 25000,
+        "imagen":"https://i.ibb.co/ZzcQ0cb3/il-1588x-N-5703189012-reb2.webp"
+    },
+        {
+        "id": 2,
+        "nombre": "Tauro",
+        "descripcion": "Cuadro decorativo signo Tauro, 60 x 70 cm",
+        "precio": 25000,
+        "imagen":"https://i.ibb.co/YFwRk1wk/il-1588x-N-5713332800-lje9.webp"
+    },
+        {
+        "id": 3,
+        "nombre": "Géminis",
+        "descripcion": "Cuadro decorativo signo Géminis, 60 x 70 cm",
+        "precio": 25000,
+        "imagen":"https://i.ibb.co/QvN5CKjv/il-1588x-N-5705671276-2c7c.webp"
+    },
+        {
+        "id": 4,
+        "nombre": "Cáncer",
+        "descripcion": "Cuadro decorativo signo Cáncer, 60 x 70 cm",
+        "precio": 25000,
+        "imagen":"https://i.ibb.co/GvGmGw8h/il-1588x-N-5760870079-26kq.webp"
+    },
+        {
+        "id": 5,
+        "nombre": "Leo",
+        "descripcion": "Cuadro decorativo signo Leo, 60 x 70 cm",
+        "precio": 25000,
+        "imagen":"https://i.ibb.co/nsxTwSVh/il-1588x-N-5710926644-bgjd.webp"
+    },
+        {
+        "id": 6,
+        "nombre": "Virgo",
+        "descripcion": "Cuadro decorativo signo Virgo, 60 x 70 cm",
+        "precio": 25000,
+        "imagen":"https://i.ibb.co/SwsG1pmG/il-1588x-N-5713309430-qwnn.webp"
+    },
+        {
+        "id": 7,
+        "nombre": "Libra",
+        "descripcion": "Cuadro decorativo signo Libra, 60 x 70 cm",
+        "precio": 25000,
+        "imagen":"https://i.ibb.co/Z1pXXg4F/il-1588x-N-5775636331-g9yc.webp"
+    },
+        {
+        "id": 8,
+        "nombre": "Escorpio",
+        "descripcion": "Cuadro decorativo signo Escorpio, 60 x 70 cm",
+        "precio": 25000,
+        "imagen":"https://i.ibb.co/wrz6Z3kb/il-1588x-N-5713375648-79qi.webp"
+    },
+        {
+        "id": 9,
+        "nombre": "Sagitario",
+        "descripcion": "Cuadro decorativo signo Sagitario, 60 x 70 cm",
+        "precio": 25000,
+        "imagen":"https://i.ibb.co/8SRTfmn/il-1588x-N-5713390780-nmia.webp"
+    },
+        {
+        "id": 10,
+        "nombre": "Capricornio",
+        "descripcion": "Cuadro decorativo signo Capricornio, 60 x 70 cm",
+        "precio": 25000,
+        "imagen":"https://i.ibb.co/yc3NWz2Z/il-1588x-N-5704611168-jqrb.webp"
+    },
+    {
+        "id": 11,
+        "nombre": "Acuario",
+        "descripcion": "Cuadro decorativo signo Acuario, 60 x 70 cm",
+        "precio": 25000,
+        "imagen":"https://i.ibb.co/3mjc6NX6/il-1588x-N-5748122237-slie.webp"
+    },
+    {
+        "id": 12,
+        "nombre": "Piscis",
+        "descripcion": "Cuadro decorativo signo Piscis, 60 x 70 cm",
+        "precio": 25000,
+        "imagen":"https://i.ibb.co/V1HFZrP/il-1588x-N-5761487917-sqw0.webp"
+    }
+]
